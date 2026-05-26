@@ -1,0 +1,94 @@
+[
+    {
+        "merged": "com.example.stockcollegeapp-debug-32:/drawable_bg_page_inventory.xml.flat",
+        "source": "com.example.stockcollegeapp-main-34:/drawable/bg_page_inventory.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-debug-32:/drawable_bg_gradient.xml.flat",
+        "source": "com.example.stockcollegeapp-main-34:/drawable/bg_gradient.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-debug-32:/layout_activity_edit_product.xml.flat",
+        "source": "com.example.stockcollegeapp-main-34:/layout/activity_edit_product.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-debug-32:/drawable_bg_page_dashboard.xml.flat",
+        "source": "com.example.stockcollegeapp-main-34:/drawable/bg_page_dashboard.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-debug-32:/drawable_bg_page_form.xml.flat",
+        "source": "com.example.stockcollegeapp-main-34:/drawable/bg_page_form.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-debug-32:/layout_activity_signup.xml.flat",
+        "source": "com.example.stockcollegeapp-main-34:/layout/activity_signup.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-debug-32:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.stockcollegeapp-main-34:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-debug-32:/drawable_bg_input_focused.xml.flat",
+        "source": "com.example.stockcollegeapp-main-34:/drawable/bg_input_focused.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-debug-32:/drawable_ic_stock_logo.xml.flat",
+        "source": "com.example.stockcollegeapp-main-34:/drawable/ic_stock_logo.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-debug-32:/layout_activity_dashboard.xml.flat",
+        "source": "com.example.stockcollegeapp-main-34:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-debug-32:/drawable_bg_input.xml.flat",
+        "source": "com.example.stockcollegeapp-main-34:/drawable/bg_input.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-debug-32:/layout_item_product.xml.flat",
+        "source": "com.example.stockcollegeapp-main-34:/layout/item_product.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-debug-32:/drawable_bg_page_sell.xml.flat",
+        "source": "com.example.stockcollegeapp-main-34:/drawable/bg_page_sell.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-debug-32:/layout_activity_sell_product.xml.flat",
+        "source": "com.example.stockcollegeapp-main-34:/layout/activity_sell_product.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-debug-32:/layout_activity_distributor.xml.flat",
+        "source": "com.example.stockcollegeapp-main-34:/layout/activity_distributor.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-debug-32:/layout_activity_add_product.xml.flat",
+        "source": "com.example.stockcollegeapp-main-34:/layout/activity_add_product.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-debug-32:/drawable_bg_page_auth.xml.flat",
+        "source": "com.example.stockcollegeapp-main-34:/drawable/bg_page_auth.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-debug-32:/layout_activity_inventory.xml.flat",
+        "source": "com.example.stockcollegeapp-main-34:/layout/activity_inventory.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-debug-32:/drawable_ic_box.xml.flat",
+        "source": "com.example.stockcollegeapp-main-34:/drawable/ic_box.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-debug-32:/drawable_bg_button.xml.flat",
+        "source": "com.example.stockcollegeapp-main-34:/drawable/bg_button.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-debug-32:/drawable_bg_page_distributor.xml.flat",
+        "source": "com.example.stockcollegeapp-main-34:/drawable/bg_page_distributor.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-debug-32:/drawable_bg_card.xml.flat",
+        "source": "com.example.stockcollegeapp-main-34:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-debug-32:/layout_activity_login.xml.flat",
+        "source": "com.example.stockcollegeapp-main-34:/layout/activity_login.xml"
+    }
+]

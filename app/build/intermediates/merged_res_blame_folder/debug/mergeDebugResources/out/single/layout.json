@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.example.stockcollegeapp-mergeDebugResources-31:/layout/activity_dashboard.xml",
+        "source": "com.example.stockcollegeapp-main-34:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-mergeDebugResources-31:/layout/activity_edit_product.xml",
+        "source": "com.example.stockcollegeapp-main-34:/layout/activity_edit_product.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-mergeDebugResources-31:/layout/activity_login.xml",
+        "source": "com.example.stockcollegeapp-main-34:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-mergeDebugResources-31:/layout/activity_add_product.xml",
+        "source": "com.example.stockcollegeapp-main-34:/layout/activity_add_product.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-mergeDebugResources-31:/layout/activity_inventory.xml",
+        "source": "com.example.stockcollegeapp-main-34:/layout/activity_inventory.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-mergeDebugResources-31:/layout/activity_distributor.xml",
+        "source": "com.example.stockcollegeapp-main-34:/layout/activity_distributor.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-mergeDebugResources-31:/layout/activity_sell_product.xml",
+        "source": "com.example.stockcollegeapp-main-34:/layout/activity_sell_product.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-mergeDebugResources-31:/layout/item_product.xml",
+        "source": "com.example.stockcollegeapp-main-34:/layout/item_product.xml"
+    },
+    {
+        "merged": "com.example.stockcollegeapp-mergeDebugResources-31:/layout/activity_signup.xml",
+        "source": "com.example.stockcollegeapp-main-34:/layout/activity_signup.xml"
+    }
+]

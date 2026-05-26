@@ -1,0 +1,172 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.stockcollegeapp"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="24"
+8-->INJECTED
+9        android:targetSdkVersion="34" />
+9-->INJECTED
+10
+11    <permission
+11-->[androidx.core:core:1.13.0] C:\Users\keert\.gradle\caches\9.4.1\transforms\c4a03f185e1d4c78cbf19f382c5c49c1\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+12        android:name="com.example.stockcollegeapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.13.0] C:\Users\keert\.gradle\caches\9.4.1\transforms\c4a03f185e1d4c78cbf19f382c5c49c1\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.13.0] C:\Users\keert\.gradle\caches\9.4.1\transforms\c4a03f185e1d4c78cbf19f382c5c49c1\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="com.example.stockcollegeapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.13.0] C:\Users\keert\.gradle\caches\9.4.1\transforms\c4a03f185e1d4c78cbf19f382c5c49c1\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.13.0] C:\Users\keert\.gradle\caches\9.4.1\transforms\c4a03f185e1d4c78cbf19f382c5c49c1\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:3:5-23:19
+18        android:allowBackup="true"
+18-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:4:9-35
+19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+19-->[androidx.core:core:1.13.0] C:\Users\keert\.gradle\caches\9.4.1\transforms\c4a03f185e1d4c78cbf19f382c5c49c1\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+20        android:debuggable="true"
+21        android:extractNativeLibs="false"
+21-->INJECTED
+22        android:icon="@mipmap/ic_launcher"
+22-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:5:9-43
+23        android:label="Stock College App"
+23-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:6:9-42
+24        android:roundIcon="@mipmap/ic_launcher"
+24-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:7:9-48
+25        android:supportsRtl="true"
+25-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:8:9-35
+26        android:testOnly="true"
+27        android:theme="@style/Theme.StockCollegeApp" >
+27-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:9:9-53
+28        <activity
+28-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:10:9-97
+29            android:name="com.example.stockcollegeapp.ui.distributor.DistributorActivity"
+29-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:10:19-69
+30            android:exported="false" />
+30-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:10:70-94
+31        <activity
+31-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:11:9-89
+32            android:name="com.example.stockcollegeapp.ui.add.EditProductActivity"
+32-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:11:19-61
+33            android:exported="false" />
+33-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:11:62-86
+34        <activity
+34-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:12:9-88
+35            android:name="com.example.stockcollegeapp.ui.add.AddProductActivity"
+35-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:12:19-60
+36            android:exported="false" />
+36-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:12:61-85
+37        <activity
+37-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:13:9-90
+38            android:name="com.example.stockcollegeapp.ui.sell.SellProductActivity"
+38-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:13:19-62
+39            android:exported="false" />
+39-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:13:63-87
+40        <activity
+40-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:14:9-93
+41            android:name="com.example.stockcollegeapp.ui.inventory.InventoryActivity"
+41-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:14:19-65
+42            android:exported="false" />
+42-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:14:66-90
+43        <activity
+43-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:15:9-93
+44            android:name="com.example.stockcollegeapp.ui.dashboard.DashboardActivity"
+44-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:15:19-65
+45            android:exported="false" />
+45-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:15:66-90
+46        <activity
+46-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:16:9-85
+47            android:name="com.example.stockcollegeapp.ui.auth.SignupActivity"
+47-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:16:19-57
+48            android:exported="false" />
+48-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:16:58-82
+49        <activity
+49-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:17:9-22:20
+50            android:name="com.example.stockcollegeapp.ui.auth.LoginActivity"
+50-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:17:19-56
+51            android:exported="true" >
+51-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:17:57-80
+52            <intent-filter>
+52-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:18:13-21:29
+53                <action android:name="android.intent.action.MAIN" />
+53-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:19:17-69
+53-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:19:25-66
+54
+55                <category android:name="android.intent.category.LAUNCHER" />
+55-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:20:17-77
+55-->C:\Users\keert\Downloads\StockCollegeApp_modified\StockApp_completed\StockCollegeApp_v2\app\src\main\AndroidManifest.xml:20:27-74
+56            </intent-filter>
+57        </activity>
+58
+59        <provider
+59-->[androidx.emoji2:emoji2:1.3.0] C:\Users\keert\.gradle\caches\9.4.1\transforms\bf57c1bae370bb20378492ec05ef0e3a\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+60            android:name="androidx.startup.InitializationProvider"
+60-->[androidx.emoji2:emoji2:1.3.0] C:\Users\keert\.gradle\caches\9.4.1\transforms\bf57c1bae370bb20378492ec05ef0e3a\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+61            android:authorities="com.example.stockcollegeapp.androidx-startup"
+61-->[androidx.emoji2:emoji2:1.3.0] C:\Users\keert\.gradle\caches\9.4.1\transforms\bf57c1bae370bb20378492ec05ef0e3a\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+62            android:exported="false" >
+62-->[androidx.emoji2:emoji2:1.3.0] C:\Users\keert\.gradle\caches\9.4.1\transforms\bf57c1bae370bb20378492ec05ef0e3a\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+63            <meta-data
+63-->[androidx.emoji2:emoji2:1.3.0] C:\Users\keert\.gradle\caches\9.4.1\transforms\bf57c1bae370bb20378492ec05ef0e3a\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+64                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+64-->[androidx.emoji2:emoji2:1.3.0] C:\Users\keert\.gradle\caches\9.4.1\transforms\bf57c1bae370bb20378492ec05ef0e3a\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+65                android:value="androidx.startup" />
+65-->[androidx.emoji2:emoji2:1.3.0] C:\Users\keert\.gradle\caches\9.4.1\transforms\bf57c1bae370bb20378492ec05ef0e3a\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+66            <meta-data
+66-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\keert\.gradle\caches\9.4.1\transforms\fab4a769fdedd20ebba8af618d054b28\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+67                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+67-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\keert\.gradle\caches\9.4.1\transforms\fab4a769fdedd20ebba8af618d054b28\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+68                android:value="androidx.startup" />
+68-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\keert\.gradle\caches\9.4.1\transforms\fab4a769fdedd20ebba8af618d054b28\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+69            <meta-data
+69-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\keert\.gradle\caches\9.4.1\transforms\88ed431b6a4298cab1df7263c52d698f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+70                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+70-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\keert\.gradle\caches\9.4.1\transforms\88ed431b6a4298cab1df7263c52d698f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+71                android:value="androidx.startup" />
+71-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\keert\.gradle\caches\9.4.1\transforms\88ed431b6a4298cab1df7263c52d698f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+72        </provider>
+73
+74        <receiver
+74-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\keert\.gradle\caches\9.4.1\transforms\88ed431b6a4298cab1df7263c52d698f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+75            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+75-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\keert\.gradle\caches\9.4.1\transforms\88ed431b6a4298cab1df7263c52d698f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+76            android:directBootAware="false"
+76-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\keert\.gradle\caches\9.4.1\transforms\88ed431b6a4298cab1df7263c52d698f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+77            android:enabled="true"
+77-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\keert\.gradle\caches\9.4.1\transforms\88ed431b6a4298cab1df7263c52d698f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+78            android:exported="true"
+78-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\keert\.gradle\caches\9.4.1\transforms\88ed431b6a4298cab1df7263c52d698f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+79            android:permission="android.permission.DUMP" >
+79-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\keert\.gradle\caches\9.4.1\transforms\88ed431b6a4298cab1df7263c52d698f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+80            <intent-filter>
+80-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\keert\.gradle\caches\9.4.1\transforms\88ed431b6a4298cab1df7263c52d698f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+81                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+81-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\keert\.gradle\caches\9.4.1\transforms\88ed431b6a4298cab1df7263c52d698f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+81-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\keert\.gradle\caches\9.4.1\transforms\88ed431b6a4298cab1df7263c52d698f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+82            </intent-filter>
+83            <intent-filter>
+83-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\keert\.gradle\caches\9.4.1\transforms\88ed431b6a4298cab1df7263c52d698f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+84                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+84-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\keert\.gradle\caches\9.4.1\transforms\88ed431b6a4298cab1df7263c52d698f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+84-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\keert\.gradle\caches\9.4.1\transforms\88ed431b6a4298cab1df7263c52d698f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+85            </intent-filter>
+86            <intent-filter>
+86-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\keert\.gradle\caches\9.4.1\transforms\88ed431b6a4298cab1df7263c52d698f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+87                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+87-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\keert\.gradle\caches\9.4.1\transforms\88ed431b6a4298cab1df7263c52d698f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+87-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\keert\.gradle\caches\9.4.1\transforms\88ed431b6a4298cab1df7263c52d698f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+88            </intent-filter>
+89            <intent-filter>
+89-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\keert\.gradle\caches\9.4.1\transforms\88ed431b6a4298cab1df7263c52d698f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+90                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+90-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\keert\.gradle\caches\9.4.1\transforms\88ed431b6a4298cab1df7263c52d698f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+90-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\keert\.gradle\caches\9.4.1\transforms\88ed431b6a4298cab1df7263c52d698f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+91            </intent-filter>
+92        </receiver>
+93    </application>
+94
+95</manifest>
